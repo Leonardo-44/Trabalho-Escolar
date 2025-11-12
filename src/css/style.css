@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    background-color: #e4e4e4;
+}
+
+a{
+    text-decoration: none;
+    color: #0D0D0D;
+    font-size: 26px;
+}
+
+a:hover{
+    color: #213d20;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #407352;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #355e43;
+}
+
+#rs{
+    margin-top: 16px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+}
+
+#nav-links{
+    list-style: none;
+    display: flex;
+    gap: 85px;
+    padding: 0;
+    margin: 0;
+    font-weight: 400;
+}
+
+#nav-links li a {
+    position: relative;
+    text-decoration: none;
+    color: #205031;
+    padding: 5px 0;
+}
+
+/* A linha começa com width 0 (invisível) */
+#nav-links li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2.2px;
+    width: 100%;
+    background-color: #5aa775;
+    transition: width 0.4s ease-in-out;
+}
+
+/* Quando passa o mouse, a linha cresce da esquerda */
+#nav-links li a:hover::after {
+    width: 100%;
+}
+
+#title{
+    color: #ffffff;
+    display: inline-block;
+    box-shadow: 2px 2px 5px #0D0D0D;
+    border-radius: 10px;
+    padding: 0 10px;
+
+}
+#info{
+    background: linear-gradient(to left, #4b8860,#11422b);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 27px;
+}
+
+.info-text{
+    color: rgb(231, 231, 231);
+    padding: 100px 120px;
+    max-width: 600px;
+}
+
+.info-text h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.info-text p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.info-image img{
+    width: 400px;
+    height: auto;
+    margin: auto;
+    margin-right: 120px;
+    border-radius: 20%;
+    box-shadow: #0D0D0D 5px 5px 15px;
+}
+
+#products{
+    padding: 100px 120px;
+    text-align: center;
+    background: #e4e4e4;
+}
+
+.products h1{
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #205031;
+    font-weight: 700;
+}
+
+.produtos-card {
+    display: inline-block;
+    width: 275px;     /* largura fixa */
+    height: 350px;    /* altura fixa */
+    background: #ececec;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: #0d0d0d83 2px 2px 10px;
+    vertical-align: top; /* alinha todos pelo topo */
+    transition: 0.3s ease;
+}
+
+.produtos-card:hover {
+    transform: scale(1.05);
+    box-shadow: #0d0d0da2 4px 4px 20px;
+}
+
+.image-products {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    box-shadow: #0D0D0D 1px 1px 5px;
+    background-color: #11422b;
+}
+
+#verao {
+    color: #e67e22; 
+}
+
+#outono {
+    color: #d35400;
+}
+
+#primavera {
+    color: #fca098;
+}
+
+#inverno {
+    color: #2980b9;
+}
+
+#chamas{
+    color: #b03a2e;
+}
+
+#aurora{
+    color: #a569bd;
+}
+
+.produtos-card p{
+    align-items: center;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.produtos-card h3{
+    color: #205031;
+    font-weight: 700;
+    font-size: 22px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#p-verao{
+    color: #aa8d43;
+    font-weight: 500;
+}
+
+#p-outono{
+    color: #442d1a;
+    font-weight: 500;
+}
+
+#p-primavera{
+    color: #c99494 ;
+    font-weight: 500
+}
+
+#p-inverno{
+    color: #022447;
+    font-weight: 500;
+}
+
+#p-chamas{
+    color: #7a261f;
+    font-weight: 500;
+}
+
+#p-aurora{
+    color: #6f3d7a;
+    font-weight: 500;
+}
+
+#sobre-nos{
+    padding: 100px 120px;
+    text-align: center;
+    background: radial-gradient(circle, #11422b 30%, #4b8860);
+}
+
+#sobre-nos h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+#sobre-nos h3{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+#sobre-nos p{
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #e0e0e0;
+}   
+
+#contatos{
+    background: #e4e4e4;
+    padding: 100px 120px;
+    text-align: center;
+}
+
+.contatos h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #205031;
+    font-weight: 700;
+}
+
+.contatos h3{
+    margin-top: 2em ;
+    font-size: 25px;
+}
+
+#redes-sociais{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.infos{
+    margin-top: 30px;
+    font-size: 18px;
+    color: #205031;
+}
+
+strong{
+    color: #11422b;
+    font-size: 25px;
+}
+
+footer{
+    background: #175c3c;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
